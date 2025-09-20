@@ -6,7 +6,7 @@ const ColorChangerApp = () => {
 
   return (
     <View style={[styles.container, { backgroundColor }]}>
-      <Button title="Default (White)" onPress={() => setBackgroundColor('white')} />
+      <Button title="Default (Black)" onPress={() => setBackgroundColor('white')} />
       <Button title="Light Blue" onPress={() => setBackgroundColor('lightblue')} />
       <Button title="Light Green" onPress={() => setBackgroundColor('lightgreen')} />
     </View>
